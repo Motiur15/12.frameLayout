@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#9D4646"
+
+    tools:context=".MainActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+
+        android:layout_margin="10dp"
+        >
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@+id/roseId"
+        android:layout_width="match_parent"
+        android:scaleType="fitXY"
+        android:layout_height="400dp"
+        android:src="@drawable/rose"
+
+        >
+
+    </ImageView>
+
+    <ImageView
+        android:id="@+id/sunflowerId"
+        android:layout_width="match_parent"
+        android:scaleType="fitXY"
+        android:layout_height="400dp"
+        android:src="@drawable/sunflower"
+        android:visibility="invisible"
+
+
+        >
+
+    </ImageView>
+
+    <ImageView
+        android:id="@+id/lilyId"
+        android:layout_width="match_parent"
+        android:scaleType="fitXY"
+        android:layout_height="400dp"
+        android:src="@drawable/lily"
+        android:visibility="invisible"
+
+
+        >
+
+    </ImageView>
+    <ImageView
+        android:id="@+id/jasmineId"
+        android:layout_width="match_parent"
+        android:scaleType="fitXY"
+        android:layout_height="400dp"
+        android:src="@drawable/jasmine"
+        android:visibility="invisible"
+
+
+        >
+
+    </ImageView>
+
+    <ImageView
+        android:id="@+id/tulipId"
+        android:layout_width="match_parent"
+        android:scaleType="fitXY"
+        android:layout_height="400dp"
+        android:src="@drawable/tulip"
+        android:visibility="invisible"
+
+
+        >
+
+    </ImageView>
+
+    <ImageView
+        android:id="@+id/merigoldId"
+        android:layout_width="match_parent"
+        android:scaleType="fitXY"
+        android:layout_height="400dp"
+        android:src="@drawable/merigold"
+        android:visibility="invisible"
+
+
+        >
+
+    </ImageView>
+    <ImageView
+        android:id="@+id/lotusId"
+        android:layout_width="match_parent"
+        android:scaleType="fitXY"
+        android:layout_height="400dp"
+        android:src="@drawable/lotus"
+        android:visibility="invisible"
+
+
+        >
+
+    </ImageView>
+
+    <ImageView
+        android:id="@+id/daisyId"
+        android:layout_width="match_parent"
+        android:scaleType="fitXY"
+        android:layout_height="400dp"
+        android:src="@drawable/daisy"
+        android:visibility="invisible"
+
+
+        >
+
+    </ImageView>
+
+
+</LinearLayout>
+
+
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            >
+
+            <TextView
+                android:id="@+id/TextViewId"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="@string/rose_description"
+                android:background="#FFC1CC"
+                android:textColor="#FF6F91"
+                android:textSize="18sp">
+
+            </TextView>
+
+
+        </LinearLayout>
+
+
+
+    </LinearLayout>
+
+
+
+
+
+
+
+
+
+
+
+
+</FrameLayout>

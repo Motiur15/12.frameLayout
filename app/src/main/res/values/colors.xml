@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+
+
+        <color name="roseColor">#4A1E1E</color>
+        <color name="roseTextColor">#FF6F91</color>
+
+        <color name="sunflowerColor">#4A3E00</color>
+        <color name="sunflowerTextColor">#FFF176</color>
+
+        <color name="lilyColor">#4A4632</color>
+        <color name="lilyTextColor">#FFF8DC</color>
+
+        <color name="jasmineColor">#4A4A4A</color>
+        <color name="jasmineTextColor">#FFFFFF</color>
+
+        <color name="tulipColor">#4A2A3A</color>
+        <color name="tulipTextColor">#FF69B4</color>
+
+        <color name="marigoldColor">#4A3300</color>
+        <color name="marigoldTextColor">#FFB74D</color>
+
+        <color name="lotusColor">#4A2D3A</color>
+        <color name="lotusTextColor">#F48FB1</color>
+
+        <color name="daisyColor">#4A4A2A</color>
+        <color name="daisyTextColor">#FFFF99</color>
+
+
+
+
+
+
+
+</resources>
